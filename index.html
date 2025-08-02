@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Simple Photo Gallery</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        
+        h1 {
+            text-align: center;
+            margin-bottom: 40px;
+            color: #333;
+        }
+        
+        .gallery {
+            width: 100%;
+            text-align: center;
+        }
+        
+        .gallery-item {
+            width: 100%;
+            padding: 5px;
+            box-sizing: border-box;
+        }
+        
+        .gallery-item img {
+            width: 100%;
+            border: 3px solid #ddd;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+        /* Two columns for tablets */
+        
+        @media (min-width: 600px) {
+            .gallery-item {
+                width: 50%;
+                float: left;
+            }
+        }
+        /* Three columns for desktops */
+        
+        @media (min-width: 900px) {
+            .gallery-item {
+                width: 33.33%;
+                float: left;
+            }
+        }
+        /* Clear floats after gallery */
+        
+        .gallery::after {
+            content: "";
+            display: table;
+            clear: both;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>My Photo Gallery</h1>
+
+    <div class="gallery">
+        <div class="gallery-item"><img src="C:\Users\Saravanan.N\OneDrive\Pictures\Camera Roll" alt="Image 1"></div>
+        <div class="gallery-item"><img src="https://in.images.search.yahoo.com/yhs/search;_ylt=Awrx.vv.KYZohcUsJh_nHgx.;_ylu=Y29sbwMEcG9zAzEEdnRpZAMEc2VjA3BpdnM-?p=animal+ima&type=fc_AAD2325CFBD_s58_g_e_d_n_c999&param1=7&param2=eJwtjstuwyAUBX%2BFZSIZfMFcMGGVyvIHVF0VsXBt4iA%2F5Ydc9esrt1mds5iRpo2Ns%2F694ADINbrEj856l%2Fjmf2pnvTHGJT7OznqOmiFnXOYsO%2BE2TM76OLrE75Wzfph%2BYt9XKTIglyOOzXSsZNwIBwaWHHFU0pJvJa%2Bkmuc%2BHOGri1uKmWaZIpfuuQ19QvrYBdKGupuupH4u0xBSLgQDpoTizCBZq0e1xJd2pq3xlbuvYfn797esEGUJFKHQlPMS6L2AkoIWKE1ujNanudcnLEAgBUWF%2FID8JtUNFDNoPn8BdYFRzQ%3D%3D&hsimp=yhs-4004&hspart=fc&ei=UTF-8&fr=yhs-fc-4004&guccounter=1&guce_referrer=aHR0cHM6Ly9pbi5zZWFyY2gueWFob28uY29tL3locy9zZWFyY2g_cD1hbmltYWwraW1hJmhzcGFydD1mYyZoc2ltcD15aHMtNDAwNCZ0eXBlPWZjX0FBRDIzMjVDRkJEX3M1OF9nX2VfZF9uX2M5OTkmcGFyYW0xPTcmcGFyYW0yPWVKd3Rqc3R1d3lBVUJYJTJCRlpTSVpmTUZjTUdHVnl2SUhWRjBWc1hCdDRpQSUyRjVZZGM5ZXNydDFtZHM1aVJwbzJOcyUyRjY5NEFESU5ickVqODU2bCUyRmptZjJwbnZUSEdKVDdPem5xT21pRm5YT1lzTyUyQkUyVE03Nk9MckU3NVd6ZnBoJTJCWXQ5WEtUSWdseU9PelhTc1pOd0lCd2FXSEhGVTBwSnZKYSUyQmttdWMlMkJIT0dyaTF1S21XYVpJcGZ1dVExOVF2cllCZEtHdXB1dXBINHUweEJTTGdRRHBvVGl6Q0JacTBlMXhKZDJwcTN4bGJ1dllmbjc5N2VzRUdVSkZLSFFsUE1TNkwyQWtvSVdLRTF1ak5hbnVkY25MRUFnQlVXRiUyRklEOEp0VU5GRE5vUG44QmRZRlJ6USUzRCUzRA&guce_referrer_sig=AQAAANJiwjZihxsFNyQuYgwUhuZrWcMlls0kMSl5yHBK8iEd6EcYyGSVGtVktRfvAi1dX49av8SJu_Mvoj4qJp-ACnC1-VzVMx1lGhbd2zi8lGPF9Q5Is1pPlA4SrYz-bz_QrwBWhyXfpkg6m0ke2XWtDxwr0kkmyF22V7b2L0GbH-KA#id=0&iurl=https%3A%2F%2Fcdn.pixabay.com%2Fphoto%2F2016%2F05%2F02%2F13%2F17%2Fdeer-1367217_640.jpg&action=click"
+                alt="Image 2"></div>
+        <div class="gallery-item"><img src="C:\Users\Saravanan.N\OneDrive\Pictures\Screenshots" alt="Image 3"></div>
+        <div class="gallery-item"><img src="https://via.placeholder.com/600x400?text=Image+4" alt="Image 4"></div>
+        <div class="gallery-item"><img src="https://via.placeholder.com/600x400?text=Image+5" alt="Image 5"></div>
+        <div class="gallery-item"><img src="https://via.placeholder.com/600x400?text=Image+6" alt="Image 6"></div>
+    </div>
+
+</body>
+
+</html>
